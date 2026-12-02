@@ -1,0 +1,9 @@
+{
+  "event_id": "evt_008",
+  "event_type": "Transaction_Success",
+  "transaction_id": "TX-1008",
+  "timestamp": "2026-12-02T09:00:00Z",
+  "amount": 125000,
+  "currency": "INR",
+  "status": "success"
+}

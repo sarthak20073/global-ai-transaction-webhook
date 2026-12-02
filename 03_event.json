@@ -1,0 +1,9 @@
+{
+  "event_id": "evt_003",
+  "event_type": "Transaction_Failed",
+  "transaction_id": "TX-1003",
+  "timestamp": "2026-12-02T09:00:00Z",
+  "amount": 125000,
+  "currency": "INR",
+  "status": "failed"
+}
